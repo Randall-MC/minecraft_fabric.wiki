@@ -54,6 +54,13 @@ Aquí encontrarás la lista de todos los mods que se van agregando así como una
 
 ---
 
+### Sonido dentro del juego
+
+- [AmbientSounds 5](https://www.curseforge.com/minecraft/mc-mods/ambientsounds): Este mod es sólo del lado del cliente, lo que añade un ambiente más vibrante.  
+**requiere CreativeCore**
+
+---
+
 ### Mods que agregan o cambian mecánicas en el juego
 
 - [ItemSwapper](https://www.curseforge.com/minecraft/mc-mods/itemswapper): Añade una interfaz de cambio de elemento que se activa al pulsar una tecla de acceso rápido (por defecto: R).
