@@ -8,6 +8,7 @@ Aquí encontrarás la lista de todos los mods que se van agregando así como una
 - [Iceberg](https://www.curseforge.com/minecraft/mc-mods/iceberg-fabric): Este mod es una biblioteca para otros mods, no hace nada por sí mismo.
 - [Forge Config API Port](https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port-fabric): Es una biblioteca de modding para desarrolladores de mods que proporciona todo el sistema de configuración de NeoForge y Forge a otros ecosistemas de modding.
 - [CreativeCore](https://www.curseforge.com/minecraft/mc-mods/creativecore): Nada más que un mod de núcleo simple requerido por la mayoría de mis mods, que contiene características útiles como una gui-api, sistema de paquetes, sistema de renderizado dinámico, gestor de nombres de transformación asm fácil y otras cosas útiles.
+- [M.R.U](https://www.curseforge.com/minecraft/mc-mods/mru): Mineblock's Repeated Utilities (M.R.U) es una biblioteca de métodos y utilidades que se usan repetidamente en mis mods.
 
 ---
 
