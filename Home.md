@@ -5,6 +5,7 @@ Aquí encontrarás la lista de todos los mods que se van agregando así como una
 ### API's, Librerías 📚
 
 - [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api): Fabric API es la biblioteca central para los hooks más comunes y las medidas de inter compatibilidad utilizadas por los mods que utilizan el Fabric toolchain.
+- [Iceberg](https://www.curseforge.com/minecraft/mc-mods/iceberg-fabric): Este mod es una biblioteca para otros mods, no hace nada por sí mismo.
 
 ---
 
@@ -32,3 +33,12 @@ Aquí encontrarás la lista de todos los mods que se van agregando así como una
 - [Detail Armor Bar](https://www.curseforge.com/minecraft/mc-mods/detail-armor-bar): Detail armor bar añade más información a la barra de armadura.
 - [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin): Mod independiente que proporciona algunas funciones del HUD, como mostrar el valor exacto de saturación/agotamiento.
 - [Status Effect Bars](https://www.curseforge.com/minecraft/mc-mods/status-effect-bars): Un client-side mod que añade pequeñas barras personalizables a la superposición de efectos de estado y en el inventario para mostrar la duración restante de los efectos.
+- [Flow](https://www.curseforge.com/minecraft/mc-mods/flow): Flow es un mod de animación de interfaz de usuario de inventario que te permite configurar una animación de entrada-salida al abrir y cerrar cualquier pantalla de inventario.
+- [Advancement Plaques](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques-fabric): Este mod sustituye esas aburridas y anticlimáticas ventanas emergentes de avance por elegantes placas brillantes.  
+**
+requiere 
+---
+
+### Mods que agregan o cambian mecánicas en el juego
+
+- [ItemSwapper](https://www.curseforge.com/minecraft/mc-mods/itemswapper): Añade una interfaz de cambio de elemento que se activa al pulsar una tecla de acceso rápido (por defecto: R).
