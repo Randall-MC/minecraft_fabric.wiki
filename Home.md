@@ -13,3 +13,4 @@ Aquí encontrarás la lista de todos los mods que se van agregando así como una
 - [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium): CLient-side mod que mejora enormemente el rendimiento de renderizado al tiempo que corrige algunos problemas gráficos.
 - [Iris Shaders](https://www.curseforge.com/minecraft/mc-mods/irisshaders): Open-source shaders mod compatible con Optifine shaderpacks.
 - [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium): Lithium es un mod de optimización de propósito general para Minecraft que trabaja para mejorar una serie de sistemas (física del juego, mob AI, tictac de bloques, etc.) sin cambiar ningún comportamiento.
+- [Starlight](https://www.curseforge.com/minecraft/mc-mods/starlight): Mod para reescribir el motor de iluminación con el fin de corregir el rendimiento y los errores de iluminación.
