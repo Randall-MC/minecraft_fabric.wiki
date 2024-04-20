@@ -35,8 +35,8 @@ Aquí encontrarás la lista de todos los mods que se van agregando así como una
 - [Status Effect Bars](https://www.curseforge.com/minecraft/mc-mods/status-effect-bars): Un client-side mod que añade pequeñas barras personalizables a la superposición de efectos de estado y en el inventario para mostrar la duración restante de los efectos.
 - [Flow](https://www.curseforge.com/minecraft/mc-mods/flow): Flow es un mod de animación de interfaz de usuario de inventario que te permite configurar una animación de entrada-salida al abrir y cerrar cualquier pantalla de inventario.
 - [Advancement Plaques](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques-fabric): Este mod sustituye esas aburridas y anticlimáticas ventanas emergentes de avance por elegantes placas brillantes.  
-**
-requiere 
+**requiere Iceberg**
+
 ---
 
 ### Mods que agregan o cambian mecánicas en el juego
