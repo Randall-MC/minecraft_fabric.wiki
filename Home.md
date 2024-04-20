@@ -58,6 +58,7 @@ Aquí encontrarás la lista de todos los mods que se van agregando así como una
 
 - [AmbientSounds 5](https://www.curseforge.com/minecraft/mc-mods/ambientsounds): Este mod es sólo del lado del cliente, lo que añade un ambiente más vibrante.  
 **requiere CreativeCore**
+-[Dynamic Surroundings](https://www.curseforge.com/minecraft/mc-mods/dynamic-surroundings-fabric-edition): Altera el tejido de Minecraft experiencia de sonido y efectos visuales.
 
 ---
 
