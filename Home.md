@@ -6,6 +6,8 @@ Aquí encontrarás la lista de todos los mods que se van agregando así como una
 
 - [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api): Fabric API es la biblioteca central para los hooks más comunes y las medidas de inter compatibilidad utilizadas por los mods que utilizan el Fabric toolchain.
 - [Iceberg](https://www.curseforge.com/minecraft/mc-mods/iceberg-fabric): Este mod es una biblioteca para otros mods, no hace nada por sí mismo.
+- [Forge Config API Port](https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port-fabric): Es una biblioteca de modding para desarrolladores de mods que proporciona todo el sistema de configuración de NeoForge y Forge a otros ecosistemas de modding.
+- [CreativeCore](https://www.curseforge.com/minecraft/mc-mods/creativecore): Nada más que un mod de núcleo simple requerido por la mayoría de mis mods, que contiene características útiles como una gui-api, sistema de paquetes, sistema de renderizado dinámico, gestor de nombres de transformación asm fácil y otras cosas útiles.
 
 ---
 
@@ -35,10 +37,11 @@ Aquí encontrarás la lista de todos los mods que se van agregando así como una
 - [Status Effect Bars](https://www.curseforge.com/minecraft/mc-mods/status-effect-bars): Un client-side mod que añade pequeñas barras personalizables a la superposición de efectos de estado y en el inventario para mostrar la duración restante de los efectos.
 - [Flow](https://www.curseforge.com/minecraft/mc-mods/flow): Flow es un mod de animación de interfaz de usuario de inventario que te permite configurar una animación de entrada-salida al abrir y cerrar cualquier pantalla de inventario.
 - [Advancement Plaques](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques-fabric): Este mod sustituye esas aburridas y anticlimáticas ventanas emergentes de avance por elegantes placas brillantes.  
-**requiere Iceberg**
+**requiere Iceberg, Forge Config API Port**
 - [Tiny Item Animations](https://www.curseforge.com/minecraft/mc-mods/tiny-item-animations): Este mod añade pequeñas animaciones cuando tomas o introduces objetos con el ratón. Eso es todo.
 - [Eating Animation](https://www.curseforge.com/minecraft/mc-mods/eating-animation-fabric): Añade animaciones de sprites para objetos comestibles y bebibles.
 - [EnhancedVisuals](https://www.curseforge.com/minecraft/mc-mods/enhancedvisuals): Proporciona una experiencia más envolvente añadiendo efectos al HUD.  
+**requiere CreativeCore**  
 ***resource pack [EnhancedVisual Pixelated](https://www.curseforge.com/minecraft/texture-packs/enhancedvisual-pixelated)***
 - [CameraOverhaul](https://www.curseforge.com/minecraft/mc-mods/cameraoverhaul): Un mod del lado del cliente que añade varias rotaciones de cámara, para enfatizar el movimiento del jugador y mejorar la respuesta visual.
 
