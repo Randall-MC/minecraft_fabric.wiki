@@ -4,8 +4,8 @@ Existirán casos en los que los mods todavía no estén actualizados o quizá ha
 
 ## Mods que pueden reemplazar a otros mods de la lista
 
-[Cloth Config API](https://www.curseforge.com/minecraft/mc-mods/cloth-config): Cloth Config API es una api de pantalla de configuración. *Puede usarse en lugar de YetAnotherConfigLib*.
+- [Cloth Config API](https://www.curseforge.com/minecraft/mc-mods/cloth-config): Cloth Config API es una api de pantalla de configuración. *Puede usarse en lugar de YetAnotherConfigLib*.
 
 ## Mods incompatibles parcialmente
 
-[Exordium](https://www.curseforge.com/minecraft/mc-mods/exordium): Renderiza la GUI a una velocidad de fotogramas fija más baja (configurable en los ajustes), liberando tiempo de CPU y GPU para el renderizado del mundo. No hay ninguna buena razón para renderizar la barra de acceso directo a más de 100 FPS. Este mod puede causar problemas con mods como
+- [Exordium](https://www.curseforge.com/minecraft/mc-mods/exordium): Renderiza la GUI a una velocidad de fotogramas fija más baja (configurable en los ajustes), liberando tiempo de CPU y GPU para el renderizado del mundo. No hay ninguna buena razón para renderizar la barra de acceso directo a más de 100 FPS. Este mod puede causar problemas con mods como **Dynamic Crosshair** y **Auto Hud**.
