@@ -10,7 +10,8 @@ Aquí encontrarás la lista de todos los mods que se van agregando así como una
 
 ### Mods para configuración
 
-- [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl): Es sólo una librería de configuración, sólo la generación de pantallas de configuración.
+- [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl): Es sólo una librería de configuración, sólo la generación de pantallas de configuración. **Este mod está a prueba, si no funciona, se puede usar Cloth-config**
+- [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu): Añade una pantalla para ver la lista de mods instalados.
 
 ---
 
@@ -26,3 +27,8 @@ Aquí encontrarás la lista de todos los mods que se van agregando así como una
 ### Mods para la interfaz gráfica 📺
 
 - [Dynamic Crosshair](https://www.curseforge.com/minecraft/mc-mods/dynamic-crosshair): Oculta o cambia la retícula en función del contexto.
+- [Dynamic Crosshair Compat](https://www.curseforge.com/minecraft/mc-mods/dynamic-crosshair-compat): Este es un complemento del mod Dynamic Crosshair que añade compatibilidad con algunos mods. Al utilizar este complemento, las retículas situacionales reflejarán con mayor precisión los objetos, bloques y comportamientos modificados.
+- [Auto HUD](https://www.curseforge.com/minecraft/mc-mods/auto-hud): Auto HUD es un mod de Minecraft que oculta partes de la interfaz de usuario (HUD) que en ese momento no interesan.
+- [Detail Armor Bar](https://www.curseforge.com/minecraft/mc-mods/detail-armor-bar): Detail armor bar añade más información a la barra de armadura.
+- [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin): Mod independiente que proporciona algunas funciones del HUD, como mostrar el valor exacto de saturación/agotamiento.
+- [Status Effect Bars](https://www.curseforge.com/minecraft/mc-mods/status-effect-bars): Un client-side mod que añade pequeñas barras personalizables a la superposición de efectos de estado y en el inventario para mostrar la duración restante de los efectos.
