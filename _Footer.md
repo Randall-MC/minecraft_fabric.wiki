@@ -1,3 +1,3 @@
 # ¿Puedo agregar este mod?
 
-Existirán casos en los que los mods todavía no estén actualizados o quizá haya mods que te gustaría y que si están para la versión 1.20.4. Pues esos mods estarán por acá. Probablemente las sugerencias de mods que si están actualizados los dejaré de este lado 👇🏼 (*footer*) y los mods que aún no están para esta versión pero que puede que los actualicen en un futuro los dejaré de lado del *Custom Side Bar* que me parece que está de lado derecho 👉🏼.
+Existirán casos en los que los mods todavía no estén actualizados o quizá haya mods que te gustaría y que si están para la versión 1.20.4. Las sugerencias de mods que si están actualizados estarán de este lado 👇🏼 (*footer*) y los mods que aún no están para esta versión pero que puede que los actualicen en un futuro los dejaré de lado del *Custom Side Bar* que está de lado derecho 👉🏼.
