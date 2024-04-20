@@ -36,6 +36,17 @@ Aquí encontrarás la lista de todos los mods que se van agregando así como una
 - [Flow](https://www.curseforge.com/minecraft/mc-mods/flow): Flow es un mod de animación de interfaz de usuario de inventario que te permite configurar una animación de entrada-salida al abrir y cerrar cualquier pantalla de inventario.
 - [Advancement Plaques](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques-fabric): Este mod sustituye esas aburridas y anticlimáticas ventanas emergentes de avance por elegantes placas brillantes.  
 **requiere Iceberg**
+- [Tiny Item Animations](https://www.curseforge.com/minecraft/mc-mods/tiny-item-animations): Este mod añade pequeñas animaciones cuando tomas o introduces objetos con el ratón. Eso es todo.
+- [Eating Animation](https://www.curseforge.com/minecraft/mc-mods/eating-animation-fabric): Añade animaciones de sprites para objetos comestibles y bebibles.
+- [EnhancedVisuals](https://www.curseforge.com/minecraft/mc-mods/enhancedvisuals): Proporciona una experiencia más envolvente añadiendo efectos al HUD.  
+***resource pack [EnhancedVisual Pixelated](https://www.curseforge.com/minecraft/texture-packs/enhancedvisual-pixelated)***
+- [CameraOverhaul](https://www.curseforge.com/minecraft/mc-mods/cameraoverhaul): Un mod del lado del cliente que añade varias rotaciones de cámara, para enfatizar el movimiento del jugador y mejorar la respuesta visual.
+
+---
+
+### Efectos visuales
+
+- [No Night Vision Flickering](https://www.curseforge.com/minecraft/mc-mods/no-night-vision-flickering): Mod muy simple que cambia el parpadeo de vainilla que ocurre durante los últimos 10 segundos de Visión Nocturna, a un desvanecimiento suave durante 5 segundos.
 
 ---
 
